@@ -1,0 +1,54 @@
+*{
+    font-family: cursive;
+}
+.background{
+    background-color:#fff7ed ;
+}
+h1{
+    background-color: #fde68a;
+    color: #92400e;
+    text-align: center;
+}
+.nva{
+    background-color: #fed7aa;
+    text-align: center;
+    
+
+}
+a{
+    color: #92400e;
+    text-align: center;
+    font-weight: bold;
+    font-size: 17px;
+}
+a:hover{
+    color: white;
+    background-color: #92400e;
+}
+.center{
+    text-align: center;
+
+}
+.introduce{
+    background-color: white;
+
+}
+h2{
+    color:#92400e ;
+}
+li{
+    font-size: 20px;
+}
+.li:hover{
+    background-color:#92400e ;
+    color: yellow;
+}
+.footer{
+    background-color:#92400e ;
+
+}
+.footer p{
+    color: white;
+    text-align: center;
+}
+
